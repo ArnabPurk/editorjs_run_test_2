@@ -1,0 +1,5 @@
+@import "tailwindcss";
+@plugin "@tailwindcss/typography";
+.ce-block__content {
+    @apply prose max-w-none;
+}

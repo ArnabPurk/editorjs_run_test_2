@@ -1,0 +1,13 @@
+<div id="<%= dom_id article %>" class="w-full sm:w-auto my-5 space-y-5">
+  <div>
+    <strong class="block font-medium mb-1">Title:</strong>
+    <%= article.title %>
+  </div>
+  <div>
+    <strong class="block font-medium mb-1">Content:</strong>
+    <div class="prose max-w-none lg:prose-xl">
+      <%= display_content(article.content) %>
+    </div>
+
+  </div>
+</div>
